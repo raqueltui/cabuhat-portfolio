@@ -1,0 +1,269 @@
+/* Reset & Fonts */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* NAVBAR */
+.navbar {
+  position: fixed;        /* stays at top even when scrolling */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 65px;
+  background: linear-gradient(90deg, #0b0e19, #111425);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 50px;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Logo/Profile Area */
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.nav-profile {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.nav-name {
+  font-weight: 700;
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+/* Nav Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+.nav-links li a {
+  text-decoration: none;
+  color: #c9d1d9;
+  font-size: 1rem;
+  transition: color 0.3s;
+}
+.nav-links li a:hover {
+  color: #00adb5;
+}
+
+/* Push content down (to not hide under fixed navbar) */
+body {
+  padding-top: 65px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    height: auto;
+    padding: 15px;
+  }
+  .nav-links {
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 10px;
+  }
+}
+
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+background-color: #0f1930; /* A clean navy-like IT background */
+  color: white;
+  text-align: center;
+}
+
+.hero h1 span {
+  color: #00adb5;
+}
+.hero .btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 25px;
+  background: #00adb5;
+  color: #fff;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: background 0.3s, transform 0.3s;
+}
+.hero .btn:hover {
+  background: #028a90;
+  transform: scale(1.1);
+}
+
+/* About Section */
+.about {
+  padding: 60px 20px;
+  background: #f9f9f9;
+  text-align: center;
+}
+.about-container {
+  max-width: 900px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
+.profile-pic {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.about-text {
+  flex: 1;
+  text-align: left;
+}
+.skills {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+.skills li {
+  background: #00adb5;
+  color: #fff;
+  padding: 5px 12px;
+  border-radius: 20px;
+}
+
+/* Portfolio Section */
+.portfolio {
+  padding: 60px 20px;
+  text-align: center;
+}
+.portfolio h2 {
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+.portfolio-grid {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Landscape Card Style */
+.card {
+  display: flex;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+.card img {
+  width: 45%;
+  object-fit: cover;
+}
+.card-content {
+  padding: 20px;
+  text-align: left;
+}
+.card-content h3 {
+  margin-bottom: 10px;
+  color: #333;
+}
+.card-content p {
+  color: #555;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .card {
+    flex-direction: column;
+    text-align: center;
+  }
+  .card img {
+    width: 100%;
+  }
+  .card-content {
+    text-align: center;
+  }
+}
+
+
+/* Contact Section */
+.contact {
+  background: #0b0e19;
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px;
+  border-radius: 15px;
+  margin: 40px auto;
+  max-width: 1000px;
+}
+.contact h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #fff;
+}
+.contact-icons a {
+  display: inline-block;
+  margin: 0 10px;
+  background-color: #0e1420;
+  color: #76baff;
+  font-size: 24px;
+  padding: 15px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.contact-icons a:hover {
+  background-color: #76baff;
+  color: #0e1420;
+  transform: translateY(-5px);
+}
+
+.contact p {
+  margin: 8px 0;
+  color: #c9d1d9;
+}
+.contact a {
+  color: #9fd1ff;
+  text-decoration: none;
+}
+.contact a:hover {
+  text-decoration: underline;
+}
+
+/* Make sure it’s centered and responsive */
+@media (max-width: 768px) {
+  .contact {
+    border-radius: 10px;
+    padding: 30px 15px;
+  }
+  .social-icons a {
+    font-size: 1rem;
+    padding: 8px 10px;
+  }
+}
+
+  
+
